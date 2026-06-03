@@ -12,5 +12,5 @@ spec:
   template:
     spec:
       containers:
-        - image: quay.io/rhtap_qe/e2e-tests-dotnet-basic-olkjxbeb:715697f6d6636e67d289677d8724ad56cbc75cea
+        - image: quay.io/rhtap_qe/e2e-tests-dotnet-basic-olkjxbeb:40a43f4927af3e0cd93abe45810e2d2b31750052
           name: container-image
